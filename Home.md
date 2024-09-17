@@ -1,9 +1,6 @@
 # Planung
 
 ## Zeitplanung
-## Videoplanung
-## Fotoplanung
-
 |     Datum           |     Standpunkt                    |
 |---------------------|-----------------------------------|
 |     20.8            |     Wireframe                     |
@@ -13,3 +10,10 @@
 |     10.9            |     Git   Repository              |
 |     17.9            |     Git Wiki                      |
 |     24.9            |     Planung   Fertigstellen       |
+
+## Videoplanung
+Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige vor und der dritte muss stehen bleiben. 
+
+## Fotoplanung
+Gleiche Situation wie beim Video
+
