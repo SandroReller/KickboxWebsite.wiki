@@ -1,5 +1,5 @@
 # Planung
 
 ## Zeitplanung
-##Videoplanung
-##Fotoplanung
+## Videoplanung
+## Fotoplanung
