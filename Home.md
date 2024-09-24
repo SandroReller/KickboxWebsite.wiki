@@ -17,3 +17,6 @@ Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige vor und de
 ## Fotoplanung
 Gleiche Situation wie beim Video
 
+## Inhalt
+
+
