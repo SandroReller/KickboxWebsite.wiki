@@ -13,7 +13,7 @@
 |     24.9            |     Planung   Fertigstellen       |
 
 ## Videoplanung
-Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige vor und der dritte muss stehen bleiben. 
+Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige die  Kombinationen vor und der dritte muss stehen bleiben. 
 
 ## Fotoplanung
 Gleiche Situation wie beim Video. es soll am Schluss eine Fotogalerie ergeben.
