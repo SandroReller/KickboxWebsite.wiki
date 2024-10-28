@@ -14,10 +14,10 @@
 |     22.10           |     Backend fertigstellen         |
 
 ## Videoplanung
-Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige die  Kombinationen vor und der dritte muss stehen bleiben. 
+Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige die  Kombinationen vor und der dritte muss stehen bleiben. Es gibt ein Video von den Einzelnen Strikes separat und von jeder Kombination einzeln.
 
 ## Fotoplanung
-Gleiche Situation wie beim Video. es soll am Schluss eine Fotogalerie ergeben.
+Gleiche Situation wie beim Video. Die Fotos werden am Schluss so angeordnet, dass es eine Schritt für Schritt Anleitung ergibt. Das heisst jeder Bestandteil der Kombination wird einzeln als Foto erfasst.
 
 ## Inhalt
 
