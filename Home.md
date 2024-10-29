@@ -27,6 +27,6 @@ Diese Strikes sind alle, die man für die Kombinationen auf den folgenden Seiten
 
 ## Wireframe
 Das Wireframe ist der Blueprint der Webseite und Visualisiert die geplanten Elemente für die Webseite.
-Mein Wireframe ist in einer Separaten Seite dieses Wikis. Dort stehen meine Ideen für die Webseite und deren Beschreibung
+Mein Wireframe ist in einer Separaten Seite dieses Wikis. Dort stehen meine Ideen für die Webseite und deren Beschreibung.
 
 
