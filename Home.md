@@ -20,5 +20,5 @@ Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige die  Kombi
 Gleiche Situation wie beim Video. Die Fotos werden am Schluss so angeordnet, dass es eine Schritt für Schritt Anleitung ergibt. Das heisst jeder Bestandteil der Kombination wird einzeln als Foto erfasst.
 
 ## Inhalt
-
+Die Webseite soll ein Tutorial sein. Auf der Startseite
 
