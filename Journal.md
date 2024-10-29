@@ -9,7 +9,7 @@ Wir haben einen Zeitplan für die nächsten Wochen gemacht und die wichtigsten S
 Selbsterklärend
 
 ## 03.09. - Planung Video und Bilder
-Wir haben das Storyboard für das Video fertiggestellt und entschieden, welche Bilder wir brauchen.
+Ich habe das Storyboard für das Video fertiggestellt und entschieden, welche Bilder wir brauchen.
 
 ## 10.09. - Git Repository
 Heute habe ich ein Git Repository gemacht.
@@ -22,4 +22,4 @@ Wir haben ein Wiki im Git erstellt, um wichtige Infos und Anleitungen zu sammeln
 Wir haben die noch offenen Aufgaben besprochen und eine Liste gemacht, um alles rechtzeitig fertig zu bekommen.
 
 ## 22.10. - Backend fertigstellen
-Unser Lehrer hat heute das Backend bereitgestellt und uns erklärt, wie wir es mit unserer Anwendung verbinden können.
+Ich habe die Backend -Aufgabe gemacht und Kann sie jetzt für die Webseite verwenden.
