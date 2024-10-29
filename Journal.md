@@ -1,5 +1,5 @@
-# Journal
-20.08. - Wireframe
+
+## 20.08. - Wireframe
 Heute haben wir den Wireframe erstellt. Das ist eine einfache Skizze, wie unsere Anwendung aussehen und aufgebaut sein soll.
 
 ## 27.08. - Zeitplanung
