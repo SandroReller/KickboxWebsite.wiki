@@ -25,4 +25,8 @@ Gleiche Situation wie beim Video. Die Fotos werden am Schluss so angeordnet, das
 Die Webseite soll ein Tutorial sein. Auf der Startseite stehen Informationen über den Sport und worum es auf der Webseite geht. Wenn man runterscrollt, gibt es eine schnelle Kick - Animation. Unten ist das Tutorial für die einzelnen Schläge. Jab, Cross, Hook, Lowkick. 
 Diese Strikes sind alle, die man für die Kombinationen auf den folgenden Seiten braucht.
 
+## Wireframe
+Das Wireframe ist der Blueprint der Webseite und Visualisiert die geplanten Elemente für die Webseite.
+Mein Wireframe ist in einer Separaten Seite dieses Wikis. Dort stehen meine Ideen für die Webseite und deren Beschreibung
+
 
