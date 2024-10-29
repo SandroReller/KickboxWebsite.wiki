@@ -21,5 +21,5 @@ Wir haben ein Wiki im Git erstellt, um wichtige Infos und Anleitungen zu sammeln
 ## 24.09. - Planung Fertigstellen
 Wir haben die noch offenen Aufgaben besprochen und eine Liste gemacht, um alles rechtzeitig fertig zu bekommen.
 
-## 22.10. - Backend fertigstellen (Lehrer-Aufgabe)
+## 22.10. - Backend fertigstellen
 Unser Lehrer hat heute das Backend bereitgestellt und uns erklärt, wie wir es mit unserer Anwendung verbinden können.
