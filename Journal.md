@@ -22,5 +22,5 @@ Wir haben die noch offenen Aufgaben besprochen und eine Liste gemacht, um alles 
 ## 22.10. - Backend fertigstellen
 Ich habe die Backend -Aufgabe gemacht und Kann sie jetzt für die Webseite verwenden.
 
-## 29.10. - Webseite erstellen
+## 30.10. - Webseite erstellen
 Heute habe ich angefangen, die Webseite mit React zu programmieren. Es viel mir schwer wider mit React anzufangen, weil ich das ein Quartal nicht machte.
