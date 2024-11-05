@@ -21,10 +21,10 @@
 
 
 ## Videoplanung
-Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige die  Kombinationen vor und der dritte muss stehen bleiben. Es gibt ein Video von den Einzelnen Strikes separat und von jeder Kombination einzeln.
+Ich werde das Video mit zwei Freunden Drehen. Jemand filmt, ich zeige die  Kombinationen vor und der dritte muss stehen bleiben. Es gibt ein Video von den Einzelnen Strikes separat und von jeder Kombination einzeln. Die Kombinationen sollen vom bestmöglichen Winkel gefilmt werden, die den Sinn der Kombination unterstreichen.
 
 ## Fotoplanung
-Gleiche Situation wie beim Video. Die Fotos werden am Schluss so angeordnet, dass es eine Schritt für Schritt Anleitung ergibt. Das heisst jeder Bestandteil der Kombination wird einzeln als Foto erfasst.
+Gleiche Situation wie beim Video. Die Fotos werden am Schluss so angeordnet, dass es eine Schritt für Schritt Anleitung ergibt. Das heisst jeder Bestandteil der Kombination wird einzeln als Foto erfasst. Der Kamerawinkel soll den einzelnen Schlag möglichst gut und verständlich zeigen.
 
 ## Inhalt
 Die Webseite soll ein Tutorial sein. Auf der Startseite stehen Informationen über den Sport und worum es auf der Webseite geht. Wenn man runterscrollt, gibt es eine schnelle Kick - Animation. Unten ist das Tutorial für die einzelnen Schläge. Jab, Cross, Hook, Lowkick. 
