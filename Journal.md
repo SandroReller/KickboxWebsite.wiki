@@ -1,6 +1,6 @@
 
 ## 20.08. - Wireframe
-Heute haben wir den Wireframe erstellt. Das ist eine einfache Skizze, wie unsere Anwendung aussehen und aufgebaut sein soll.
+Heute haben wir den Wireframe erstellt. Das ist eine einfache Skizze, wie unsere Anwendung aussehen und aufgebaut sein soll. Dazu benutzte ich Draw.io, weil ich die Webseite schon kannte und weiss wie man damit umgeht. Es war langweilig und repetitiv.
 
 ## 27.08. - Zeitplanung
 Wir haben einen Zeitplan für die nächsten Wochen gemacht und die wichtigsten Schritte, Deadlines festgelegt. Das fällt mir immer schwer, weil es nicht so einfach ist, einen fernen zietpunkt festzulegen, wann man einen Task fertigstellen muss, beziehungsweise wie lange man für etwas hat.
