@@ -15,7 +15,7 @@
 |     5.11            |     Webseite Weiterarbeiten       |
 |     7.11            |     Webseite Weiterarbeiten       |
 |     14.11           |     Das Geundgerüst der Webseite fast fertigstellen   |
-|     21.11            |     Grundgerüst der React Webseite fertigstellen     |
+|     21.11           |     Grundgerüst der React Webseite fertigstellen     |
 |     28.11           |     anfangen Webseite mit sinnvollen Inhalten füllen  |
 
 
