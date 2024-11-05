@@ -5,8 +5,6 @@ Heute haben wir den Wireframe erstellt. Das ist eine einfache Skizze, wie unsere
 ## 27.08. - Zeitplanung
 Wir haben einen Zeitplan für die nächsten Wochen gemacht und die wichtigsten Schritte, Deadlines festgelegt.
 
-## Hausaufgabe: Videodreh
-Selbsterklärend
 
 ## 03.09. - Planung Video und Bilder
 Ich habe das Storyboard für das Video fertiggestellt und entschieden, welche Bilder wir brauchen.
