@@ -3,24 +3,25 @@
 Heute haben wir den Wireframe erstellt. Das ist eine einfache Skizze, wie unsere Anwendung aussehen und aufgebaut sein soll.
 
 ## 27.08. - Zeitplanung
-Wir haben einen Zeitplan für die nächsten Wochen gemacht und die wichtigsten Schritte, Deadlines festgelegt.
+Wir haben einen Zeitplan für die nächsten Wochen gemacht und die wichtigsten Schritte, Deadlines festgelegt. Das fällt mir immer schwer, weil es nicht so einfach ist, einen fernen zietpunkt festzulegen, wann man einen Task fertigstellen muss, beziehungsweise wie lange man für etwas hat.
+PS die Planung war komplett falsch.
 
 
 ## 03.09. - Planung Video und Bilder
-Ich habe das Storyboard für das Video fertiggestellt und entschieden, welche Bilder wir brauchen.
+Heute bin ich mit der Video und Fotoplanung nicht fertig geworden. Ausserdem erstellte ich mein Github Repo. Heute war ein langweiliger Tag.
 
 ## 10.09. - Git Repository
-Heute habe ich ein Git Repository gemacht.
+Heute habe ich das Git Repository mit dem vorgegebenen Projekt verbunden. Den Prozess habe ich heute zum ersten Mal gemacht und das war Etwas, das ich lernen konnte.
 
 
 ## 17.09. - Git Wiki
 Wir haben ein Wiki im Git erstellt, um wichtige Infos und Anleitungen zu sammeln. Es ist aber noch nicht fertig.
 
 ## 24.09. - Planung Fertigstellen
-Wir haben die noch offenen Aufgaben besprochen und eine Liste gemacht, um alles rechtzeitig fertig zu bekommen.
+Wir haben die noch offenen Aufgaben besprochen und eine Liste gemacht, um alles rechtzeitig fertig zu bekommen. Vorallem das Journal und die Foto/ Videoplanung zu implementieren nahm viel Zeit in Anspruch.
 
 ## 22.10. - Backend fertigstellen
-Ich habe die Backend -Aufgabe gemacht und Kann sie jetzt für die Webseite verwenden.
+Ich habe die Backend -Aufgabe gemacht und Kann sie jetzt für die Webseite verwenden. Sie war schwierig und ich konnte noch was daraus lernen.
 
 ## 30.10. - Webseite erstellen
-Heute habe ich angefangen, die Webseite mit React zu programmieren. Es viel mir schwer wider mit React anzufangen, weil ich das ein Quartal nicht machte.
+Heute habe ich angefangen, die Webseite mit React zu programmieren. Es viel mir schwer wider mit React anzufangen, weil ich das ein Quartal nicht machte. Ich brauchte viel Zeit anfangs um wider "reinzukommen". Es war wie ein React Repetitionstag.
