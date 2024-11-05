@@ -12,6 +12,9 @@
 |     24.9            |     Planung   Fertigstellen       |
 |     22.10           |     Backend fertigstellen         |
 |     29.10           |     Anfangen mit React Webseite   |
+|     5.11            |     Webseite Weiterarbeiten       |
+|     29.10           |     Das Geundgerüst der Webseite fast fertigstellen   |
+
 
 
 ## Videoplanung
