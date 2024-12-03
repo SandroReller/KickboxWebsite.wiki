@@ -20,8 +20,13 @@ Wir haben ein Wiki im Git erstellt, um wichtige Infos und Anleitungen zu sammeln
 ## 24.09. - Planung Fertigstellen
 Wir haben die noch offenen Aufgaben besprochen und eine Liste gemacht, um alles rechtzeitig fertig zu bekommen. Vorallem das Journal und die Foto/ Videoplanung zu implementieren nahm viel Zeit in Anspruch.
 
-## 22.10. - Backend fertigstellen
-Ich habe die Backend -Aufgabe gemacht und Kann sie jetzt für die Webseite verwenden. Sie war schwierig und ich konnte noch was daraus lernen.
+## 22.10. - Backend Aufgabe
+Ich habe die Backend -Aufgabe gemacht. Sie war schwierig und ich konnte noch was daraus lernen.
 
 ## 30.10. - Webseite erstellen
 Heute habe ich angefangen, die Webseite mit React zu programmieren. Es viel mir schwer wider mit React anzufangen, weil ich das ein Quartal nicht machte. Ich brauchte viel Zeit anfangs um wider "reinzukommen". Es war wie ein React Repetitionstag.
+
+
+
+## 03.12. Webseite erstellen
+Heute bin ich auf ein Paar Probleme gestossen, wie zum Beispiel, dass nach manchen Änderungen im Browser der Body leer war. Zum Glück gibt es ja die Developer Tools auf dem Browser.
